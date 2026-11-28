@@ -57,7 +57,7 @@ and AR 70%, 15.23 GB; dense 13.76 GB).
   lightweight predictor (Sec. 6), whose masks may be smoother; not tested here.
 - Only MLP neurons are counted and masked (about 60% of Phi-2's parameters); attention-head masks are not applied,
   while Table 5's AR covers MLP neurons and attention heads. If attention stayed at AR, the whole-model fraction would
-  cross the break-even about one pass later.
+  cross the break-even up to about two passes later (latency mostly unchanged, memory 0 to 2 passes).
 - The gradient target is the dense model's top token, while the emitted token comes from the masked model; at AR 40%
   with plain GxO the sparse model's answers are visibly degraded (sometimes repetitive), and the union is measured on
   the sparse model's own generation.
